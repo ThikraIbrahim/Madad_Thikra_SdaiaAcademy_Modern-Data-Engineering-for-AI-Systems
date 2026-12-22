@@ -83,3 +83,5 @@ Observed outputs from the notebook run (note that this project uses a small synt
 ## Training-program attribution
 
 This project was completed for the **Madad — Modern Data Engineering Workshop**, a three-day hands-on program guided by the **SDAIA Academy AE-306** teaching reference.
+
+Training-program reference: SDAIA Academy on GitHub.
